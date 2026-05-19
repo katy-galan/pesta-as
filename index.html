@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lashes Katty Galan | Extensiones de Pestañas Punto a Punto</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+        
+        :root {
+            --rosa: #E8B4B8;
+            --negro: #1E1E1E;
+            --dorado: #C9A96E;
+            --blanco: #FAFAFA;
+            --gris: #F5F5F5;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--blanco);
+            color: var(--negro);
+            line-height: 1.6;
+        }
+        
+        .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--rosa), #f4d4d6);
+            border-radius: 0 0 30px 30px;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            color: var(--negro);
+            margin-bottom: 10px;
+        }
+        
+        .logo span { color: var(--dorado); }
+        .slogan { font-weight: 300; font-size: 1.1rem; }
+        
+        section { margin: 60px 0; }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        h2:after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background: var(--dorado);
+            display: block;
+            margin: 10px auto;
+        }
+        
+        .servicios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--rosa);
+        }
+        
+        .card h3 { color: var(--dorado); margin-bottom: 10px; font-size: 1.3rem; }
+        .precio { 
+            font-size: 1.8rem; 
+            font-weight: 600; 
+            color: var(--negro);
+            margin: 15px 0; 
+        }
+        .tiempo { 
+            background: var(--gris); 
+            padding: 5px 15px; 
+            border-radius: 20px; 
+            font-size: 0.9rem;
+            display: inline-block;
+        }
+        
+        .detalles {
+            background: var(--gris);
+            padding: 40px;
+            border-radius: 15px;
+        }
+        .detalles ul { list-style: none; }
+        .detalles li { margin: 12px 0; padding-left: 25px; position: relative; }
+        .detalles li:before { content: '✨'; position: absolute; left: 0; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--negro);
+            color: var(--blanco);
+            margin-top: 60px;
+        }
+        
+        @media (max-width: 768px) {
+            .logo { font-size: 2rem; }
+            .card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">LASHES <span>KATTY GALAN</span></h1>
+            <p class="slogan">Servicios de pestañas punto a punto | Efecto rímel natural, larga y curva</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="servicios">
+            <h2>Servicios Punto a Punto</h2>
+            <div class="servicios-grid">
+                <div class="card">
+                    <h3>Set Nuevo Clásico 1x1</h3>
+                    <p>1 extensión por cada pestaña natural tuya. Look natural, alarga y da curva.</p>
+                    <p class="precio">$350 - $450 MXN</p>
+                    <span class="tiempo">⏱️ 1.5 - 2 horas</span>
+                </div>
+                
+                <div class="card">
+                    <h3>Retoque 15 días</h3>
+                    <p>Relleno cuando traes mínimo 40% de extensiones. Antes de 15 días.</p>
+                    <p class="precio">$250 - $300 MXN</p>
+                    <span class="tiempo">⏱️ 1 - 1.5 horas</span>
+                </div>
+                
+                <div class="card">
+                    <h3>Retiro de Extensiones</h3>
+                    <p>Se quita todo con removedor profesional. No arranca tu pestaña.</p>
+                    <p class="precio">$150 MXN</p>
+                    <span class="tiempo">⏱️ 30 minutos</span>
+                </div>
+                
+                <div class="card">
+                    <h3>Baño + Cepillo</h3>
+                    <p>Limpieza profunda si llegas muy sucia antes de aplicar.</p>
+                    <p class="precio">$50 MXN extra</p>
+                    <span class="tiempo">⏱️ +15 minutos</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="detalles">
+            <h2>Detalles Importantes</h2>
+            <p><strong>Incluye:</strong></p>
+            <ul>
+                <li>Mapeo personalizado según tu ojo</li>
+                <li>Extensiones de seda/mink premium</li>
+                <li>Parche de hidrogel y cinta médica</li>
+                <li>Cepillo de regalo para cuidados</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3>LASHES KATTY GALAN</h3>
+            <p>Martínez de la Torre, Veracruz</p>
+            <p>Horario: Lunes a Sábado 10:00 am - 7:00 pm</p>
+            <p>Se trabaja solo con cita | Anticipo $100 MXN</p>
+        </div>
+    </footer>
+</body>
+</html>
